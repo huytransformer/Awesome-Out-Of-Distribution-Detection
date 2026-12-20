@@ -164,6 +164,8 @@ Selected researchers with sustained contributions to OOD detection, open-world l
 
 [Alibi Detect](https://github.com/SeldonIO/alibi-detect): high-quality toolkit for outlier, adversarial, and drift detection across modalities
 
+[abstainkit](https://github.com/freeknowledge2/abstainkit): small NumPy library for Mahalanobis-distance OOD abstention and temperature scaling, working on the logits and features of a trained classifier
+
 
 # Surveys
 
